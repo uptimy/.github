@@ -64,8 +64,9 @@ Live status for 25 developer services (GitHub, AWS, Cloudflare, Vercel, OpenAI, 
 | **[agent](https://github.com/uptimy/agent)** | Self-hosted uptime monitoring in one binary: websites, APIs, databases, cron jobs and Kubernetes, with a status page and alerts. An Uptime Kuma alternative that imports its monitors. |
 | **[uptimyctl](https://github.com/uptimy/uptimyctl)** | Uptimy from your terminal: monitors, cron jobs, incidents, status pages, alerts and reports, or a whole workspace as one file your coding agent edits. |
 | **[mcp](https://github.com/uptimy/mcp)** | Uptimy in your AI assistant: ask what's down, run incidents and set up monitoring from Claude, ChatGPT or Cursor. |
+| **[public-services](https://github.com/uptimy/public-services)** | The checks behind [Is it down?](https://www.upti.my/status?utm_source=github&utm_medium=org_profile): what we measure for GitHub, AWS, Stripe and others, one JSON file each. Add a service or a check we're missing. |
 
-All three are Apache-2.0 and welcome contributions: each has a contributing guide, and questions go to [Discord](https://www.upti.my/discord).
+All four are Apache-2.0 and welcome contributions: each has a contributing guide, and questions go to [Discord](https://www.upti.my/discord).
 
 ```bash
 go install github.com/uptimy/uptimyctl@latest
