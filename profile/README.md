@@ -2,15 +2,15 @@
   <a href="https://www.upti.my/?utm_source=github&utm_medium=org_profile&utm_campaign=logo">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://www.upti.my/brand/uptimy-logo-white.svg">
-      <img src="https://www.upti.my/brand/uptimy-logo.svg" alt="Uptimy — uptime monitoring, status pages and incident management" height="56">
+      <img src="https://www.upti.my/brand/uptimy-logo.svg" alt="Uptimy" height="56">
     </picture>
   </a>
 </p>
 
-<h3 align="center">Uptimy — the reliability platform for modern software teams</h3>
+<h3 align="center">Uptime monitoring, cron heartbeats, on-call, and status pages</h3>
 
 <p align="center">
-  Uptime monitoring, API monitoring, cron job &amp; heartbeat monitoring, status pages, incident management and alert routing — in one place.
+  Multi-region healthchecks, private-network checks, incident workflows, and customer status pages.
 </p>
 
 <p align="center">
@@ -23,20 +23,20 @@
 
 ---
 
-Most monitoring tells you whether your homepage returns `200`. **Uptimy** watches the parts that actually break: APIs, cron jobs, background workers, webhooks, queues and multi-step workflows. When something fails, it routes the alert to the right person, opens the incident, and updates your status page.
+Most monitoring tells you whether your homepage returns `200`. **Uptimy** watches what actually breaks: APIs, cron jobs, multi-step job chains, webhooks, browser flows, and private services behind your firewall. When something fails, it routes the alert to the on-call owner, opens the incident with full evidence, and updates your status page.
 
 ## What you can do with Uptimy
 
 | | |
 |---|---|
-| 🌐 **[Uptime monitoring](https://www.upti.my/uptime-monitoring?utm_source=github&utm_medium=org_profile)** | HTTP(S), SSL certificate, DNS, TCP, gRPC and GraphQL checks from multiple regions |
-| 🔌 **[API monitoring](https://www.upti.my/api-monitoring?utm_source=github&utm_medium=org_profile)** | Assert on status codes, headers, response bodies and latency |
-| ⏰ **[Cron job & heartbeat monitoring](https://www.upti.my/api-monitoring/cron-jobs?utm_source=github&utm_medium=org_profile)** | Get alerted when a scheduled job, backup or worker stops checking in |
-| 📨 **[Webhook monitoring](https://www.upti.my/webhook-monitoring?utm_source=github&utm_medium=org_profile)** | Catch missing or malformed webhooks with payload validation |
-| 🔁 **[Workflow & synthetic monitoring](https://www.upti.my/workflow-monitoring?utm_source=github&utm_medium=org_profile)** | Multi-step checks that pass data between steps, including browser flows |
-| 🚨 **[Incident management](https://www.upti.my/incident-management?utm_source=github&utm_medium=org_profile)** | Incidents created from failing monitors, with timelines and ownership |
-| 📣 **[Alert routing & escalation](https://www.upti.my/alert-routing?utm_source=github&utm_medium=org_profile)** | Deduplication, escalation policies, and Slack, Discord, email and webhook notifications |
-| 📊 **[Status pages](https://www.upti.my/status-pages?utm_source=github&utm_medium=org_profile)** | Public or private status pages that update from your monitors |
+| 🌐 **[Uptime monitoring](https://www.upti.my/uptime-monitoring?utm_source=github&utm_medium=org_profile)** | HTTP(S), SSL, DNS, TCP, gRPC, GraphQL, and MCP checks from up to 6 global regions |
+| 🔌 **[API & browser monitoring](https://www.upti.my/api-monitoring?utm_source=github&utm_medium=org_profile)** | Assert status codes, headers, response bodies, latency, multi-step API chains, and Playwright flows |
+| ⏰ **[Cron & heartbeat monitoring](https://www.upti.my/api-monitoring/cron-jobs?utm_source=github&utm_medium=org_profile)** | Get alerted when a scheduled job, backup, or worker stops checking in |
+| 🔁 **[Job chains](https://www.upti.my/workflow-monitoring?utm_source=github&utm_medium=org_profile)** | Track multi-step background jobs with `?stepKey=` pings, step order, and query or `X-` header assertions |
+| 📨 **[Webhook monitoring](https://www.upti.my/webhook-monitoring?utm_source=github&utm_medium=org_profile)** | Track webhook delivery cadence and post-200 handler stages via Heartbeat pings |
+| 🚨 **[Incident management](https://www.upti.my/incident-management?utm_source=github&utm_medium=org_profile)** | Confirmed failures open incidents with evidence, timelines, and AI Handover briefs |
+| 📣 **[Alert routing & workflows](https://www.upti.my/alert-routing?utm_source=github&utm_medium=org_profile)** | On-call schedules, escalation delays, multi-channel alerts, and Railway, Render, or Vercel self-healing |
+| 📊 **[Status pages](https://www.upti.my/status-pages?utm_source=github&utm_medium=org_profile)** | Public or private status pages that update automatically from your monitors |
 
 <p align="center">
   <a href="https://www.upti.my/status-pages?utm_source=github&utm_medium=org_profile&utm_campaign=screenshot">
